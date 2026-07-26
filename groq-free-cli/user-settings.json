@@ -1,0 +1,11 @@
+{
+  "baseURL": "https://api.groq.com/openai/v1",
+  "defaultModel": "llama-3.3-70b-versatile",
+  "apiKey": "gsk_YOUR_GROQ_KEY_HERE",
+  "models": [
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
+    "gemma2-9b-it"
+  ],
+  "settingsVersion": 2
+}
